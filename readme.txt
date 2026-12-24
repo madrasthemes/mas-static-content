@@ -60,7 +60,7 @@ Yes you can! Join in on our [GitHub repository](https://github.com/madrasthemes/
 == Changelog ==
 
 = 1.1.4 - 2026-11-26 =
-* Security - Prevent `[mas_static_content]` shortcode from rendering non-mas_static_content post types, password-protected posts, or unpublished statuses (draft, pending, future, trash) to unauthorized users.
+* Security - Prevent `[mas_static_content]` shortcode from rendering non-mas_static_content post types, password-protected posts, or unpublished statuses (draft, pending, future, trash) to unauthorized users. Special thanks to Zackary Loevseth ([ZackaryLoevseth](https://github.com/ZackaryLoevseth)) for independently identifying and responsibly disclosing the draft content exposure vulnerability.
 * Fix - Add recursion guard to shortcode and MegaMenu block rendering to prevent infinite loops on self-referential static content.
 * Fix - Guard admin list table column array keys (`cb`, `title`) for PHP 8.4 compatibility.
 * Fix - Properly handle `wrap="0"` and `wrap="false"` in `[mas_static_content]` shortcode.
